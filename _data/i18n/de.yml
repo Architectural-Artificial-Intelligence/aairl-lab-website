@@ -326,6 +326,8 @@ members:
 
       Jonathans Forschung entwickelt und evaluiert computergestützte Werkzeuge für partizipatives Design, urbane KI und urbane digitale Zwillinge. In all diesen Bereichen fragt seine Arbeit, wie KI architektonische und planerische Praxis sinnvoll unterstützen kann, ohne professionelle Verantwortung, öffentliche Deliberation oder lokales Wissen zu verdrängen.
 
+      Jonathan ist Vorstandsmitglied des [Israel Green Building Council](https://ilgbc.org/about/). Außerdem war er [Stipendiat des Azrieli Architectural Archive](https://azrieliarchitecturalarchive.com/scholarship/%d7%93%d7%b4%d7%a8-%d7%90%d7%93%d7%a8%d7%b3-%d7%99%d7%95%d7%a0%d7%aa%d7%9f-%d7%93%d7%95%d7%a8%d7%98%d7%94%d7%99%d7%99%d7%9e%d7%a8/), mit einer Forschungsarbeit, die mithilfe von KI das emotionale Erleben des Kulturpalasts (Heichal HaTarbut) in Tel Aviv und des zugehörigen Platzes kartierte.
+
       Neben seiner akademischen Arbeit hat Jonathan mehrere Technologieinitiativen gegründet und [Meirim](https://meirim.org/) mitgegründet, eine Plattform zur Förderung demokratischer Beteiligung an der Stadtplanung in Israel. Als seit 2008 eingetragener Architekt hat er gebaute Projekte entworfen, an Architekturwettbewerben teilgenommen und Design, Forschungsmethoden und Programmierung an der Tel Aviv University, dem Technion, der Ariel University, der TU München und der Cornell Tech gelehrt.
   haya-brama:
     name: "Haya Brama"
@@ -383,12 +385,6 @@ members:
       Gaya Bitman ist Architekturstudentin an der Ariel School of Architecture und Masterstudentin bei AAIRL. Ihre Forschung untersucht computergestützte Designmethoden für architektonische Probleme, die durch kulturelle, religiöse und räumliche Einschränkungen geprägt sind.
 
       Ihre aktuelle Arbeit untersucht den Einsatz genetischer Algorithmen im Design religiöser Architektur. Die Forschung verbindet regelbasiertes Design, Optimierung und architektonisches Denken und zeigt, wie computergestützte Methoden Designern helfen können, eingeschränkte Entwurfsräume systematischer zu erkunden.
-  michael-sharon:
-    name: "Michael Sharon"
-    bio: |
-      Michael Sharon ist Architekturstudent an der Ariel School of Architecture und Forschungsassistent bei AAIRL. Seine Arbeit erforscht fortgeschrittene computergestützte Methoden für architektonisches Design.
-
-      Im Rahmen des METROPOLIS-Projekts untersucht Michael, wie auf natürlicher Sprache basierende Designschnittstellen genutzt werden können, um die Planung urbaner Szenarien auf digitalen Zwillingsplattformen zu steuern.
   maya-milovidov:
     name: "Maya Milovidov"
     bio: |

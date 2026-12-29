@@ -162,11 +162,14 @@ layout: default
             {% assign proj = site.projects | where: "tag", project_tag | first %}
             {% if proj %}
             <div class="member_project_col">
-              <a href="{{ proj.url | relative_url }}" class="member_project_card">
+              <div class="member_project_card">
+              <a href="{{ proj.url | relative_url }}" class="member_project_link">
                 <img src="{{ proj.image | relative_url }}" alt="{{ proj.title }}" loading="lazy" {% include fallback.html %}>
                 <div class="member_project_card_body">
                   <strong class="member_project_card_title">{% include t_field.html obj=proj field="title" %}</strong>
                   <small class="text-muted">{% include t_field.html obj=proj field="intro" %}</small>
+                </div>
+              </a>
                   {% if proj.tag %}
                     {% assign proj_topic = site.topics | where_exp: "topic", "topic.projects contains proj.tag" | first %}
                     {% if proj_topic %}
@@ -175,8 +178,7 @@ layout: default
                     </span>
                     {% endif %}
                   {% endif %}
-                </div>
-              </a>
+              </div>
             </div>
             {% endif %}
           {% endfor %}

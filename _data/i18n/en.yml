@@ -329,6 +329,8 @@ members:
 
       Jonathan's research develops and evaluates computational tools for participatory design, urban AI, and urban digital twins. Across these areas, his work asks how AI can meaningfully support architectural and planning practice without displacing professional responsibility, public deliberation, or local knowledge.
 
+      Jonathan is a board member of the [Israel Green Building Council](https://ilgbc.org/about/). He was also an [Azrieli Architectural Archive scholar](https://azrieliarchitecturalarchive.com/scholarship/%d7%93%d7%b4%d7%a8-%d7%90%d7%93%d7%a8%d7%b3-%d7%99%d7%95%d7%a0%d7%aa%d7%9f-%d7%93%d7%95%d7%a8%d7%98%d7%94%d7%99%d7%99%d7%9e%d7%a8/), with research that used AI to map the emotional experience of Tel Aviv's Culture Palace (Heichal HaTarbut) and its square.
+
       Alongside his academic work, Jonathan has founded several technology initiatives and co-founded [Meirim](https://meirim.org/), a platform promoting democratic participation in urban planning in Israel.
   haya-brama:
     name: "Haya Brama"
@@ -386,12 +388,6 @@ members:
       Gaya Bitman is an architecture student at the Ariel School of Architecture and a master's student at AAIRL. Her research explores computational design methods for architectural problems shaped by cultural, religious, and spatial constraints.
 
       Her current work studies the use of genetic algorithms in the design of religious architecture. The research connects rule-based design, optimization, and architectural reasoning, showing how computational methods can help designers explore constrained design spaces more systematically.
-  michael-sharon:
-    name: "Michael Sharon"
-    bio: |
-      Michael Sharon is an architecture student at the Ariel School of Architecture and a research assistant at AAIRL. His work explores advanced computational methods for architectural design.
-
-      As part of the METROPOLIS project, Michael examines how natural-language-based design interfaces can be used to control the planning of urban scenarios on digital twin platforms.
   maya-milovidov:
     name: "Maya Milovidov"
     bio: |
