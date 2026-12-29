@@ -13,25 +13,40 @@ permissions:
 
 jobs:
   refresh-orcid:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
 
     steps:
       - name: Checkout branch contents
         uses: actions/checkout@v4
 
-      - name: Install Ruby packages
+      # the fetch script only needs Ruby's standard library, so no bundle install
+      - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.1"
-          bundler-cache: true
 
       - name: Fetch ORCID data for members
         run: ruby bin/fetch_orcid_works.rb
 
       - name: Commit updated ORCID data
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add _data/orcid_works
-          git diff --cached --quiet || git commit -m "Refresh member ORCID data"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh member ORCID data"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  # pushes made with the job's default token don't trigger on-push, so build here
+  deploy:
+    needs: refresh-orcid
+    if: needs.refresh-orcid.outputs.changed == 'true'
+    uses: ./.github/workflows/build-site.yaml
+    with:
+      ref: ${{ github.ref_name }}
