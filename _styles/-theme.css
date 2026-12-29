@@ -361,6 +361,11 @@
   transition: 0.3s ease;
 }
 
+.member_project_link {
+  display: block;
+  text-decoration: none;
+}
+
 .member_project_card:hover {
   box-shadow: var(--card-shadow);
   transform: translateY(-4px);
